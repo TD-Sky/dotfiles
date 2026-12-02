@@ -7,5 +7,15 @@
     "doom_loop": "ask",
     "external_directory": "deny"
   },
-  "lsp": false
+  "lsp": false,
+  "mcp": {
+    "solidcraft": {
+      "command": [
+        "/usr/bin/solidcraft-cli",
+        "mcp"
+      ],
+      "enabled": true,
+      "type": "local"
+    }
+  }
 }

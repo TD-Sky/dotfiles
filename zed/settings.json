@@ -126,5 +126,13 @@
         ]
       }
     }
+  },
+  "context_servers": {
+    "solidcraft": {
+      "args": [
+        "mcp"
+      ],
+      "command": "/usr/bin/solidcraft-cli"
+    }
   }
 }
