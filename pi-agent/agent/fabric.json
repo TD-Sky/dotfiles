@@ -1,25 +1,19 @@
 {
   "agents": {
     "defaultTools": [
-      "apply_patch",
       "bash",
-      "change_reasoning",
-      "codemode",
       "ctx_expand",
       "ctx_memory",
       "ctx_note",
       "ctx_reduce",
       "ctx_search",
       "edit",
-      "exec",
-      "exec_command",
       "fabric_exec",
       "fetch_content",
       "find",
       "get_search_content",
       "grep",
       "ls",
-      "notebook",
       "plannotator",
       "plannotator_inbox",
       "plannotator_mark_done",
@@ -30,21 +24,8 @@
       "wait",
       "web_enable",
       "web_search",
-      "write",
-      "write_stdin"
+      "write"
     ]
-  },
-  "models": {
-    "aliases": {
-      "deep": {
-        "model": "openai-codex/gpt-6.1-sol",
-        "thinking": "high"
-      },
-      "fast": {
-        "model": "deepseek/deepseek-flash",
-        "thinking": "high"
-      }
-    }
   },
   "configVersion": 4
 }

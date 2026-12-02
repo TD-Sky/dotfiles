@@ -6,7 +6,19 @@
     "npm:pi-tool-display",
     "npm:pi-anycopy",
     "npm:@narumitw/pi-btw",
-    "npm:@howaboua/pi-codex-conversion",
+    {
+      "source": "npm:@howaboua/pi-codex-conversion",
+      "piExtmgrDisabled": {
+        "version": 1,
+        "originalForm": "string",
+        "fields": {}
+      },
+      "extensions": [],
+      "skills": [],
+      "prompts": [],
+      "themes": [],
+      "autoload": true
+    },
     "npm:pi-extmgr",
     "npm:pi-fabric",
     "npm:pi-context-view",
