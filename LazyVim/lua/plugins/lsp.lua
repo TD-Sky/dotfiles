@@ -162,6 +162,21 @@ return {
                     clangd = { enable = true },
                     basedpyright = { enable = true },
                     astro = { enable = true },
+                    bacon_ls = {
+                        enabled = true,
+                        init_options = {
+                            cargo = { updateOnInsert = true },
+                        },
+                        settings = {
+                            bacon_ls = {
+                                backend = "bacon",
+                                cargo = {
+                                    command = "clippy",
+                                    updateOnInsertDebounceMillis = 500,
+                                },
+                            },
+                        },
+                    },
                     -- rumoca = {
                     --     enable = true,
                     --     cmd = { "rumoca-lsp" },

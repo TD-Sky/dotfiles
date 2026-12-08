@@ -10,6 +10,7 @@ vim.g.root_spec = {
     { ".git", ".jj", "lua" },
     "cwd",
 }
+vim.g.lazyvim_rust_diagnostics = "bacon-ls"
 
 local options = {
     -- basic
