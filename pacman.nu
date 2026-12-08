@@ -127,6 +127,11 @@ const MANIFEST = {
         manager: "cargo:src",
         desc: "格式化nushell",
     },
+    bacon: {
+        packages: ["bacon", "bacon-ls"],
+        manager: "cargo",
+        desc: "常驻后台的 rust 检查",
+    }
 
     # desktop
     qt-theme: {

@@ -20,7 +20,7 @@ def main [] {
         pip ghc fontconfig macchina paru
         uv mise atuin kitty jj jj-bond zed opencode
         niri xdg-desktop-portal xdg-desktop-portal-wlr dms
-        tombi alacritty nono pi cortexkit
+        tombi alacritty nono pi cortexkit bacon
     ] ~/.config
     | pfs [
         memo
