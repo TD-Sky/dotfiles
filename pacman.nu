@@ -354,7 +354,7 @@ const MANIFEST = {
         packages: ["asciinema-agg-bin"],
         desc: "转换asciinema到gif",
     },
-    screenkey: "按键回显",
+    showmethekey: "按键回显",
     obs-studio: "流录制",
 
     # cargo
