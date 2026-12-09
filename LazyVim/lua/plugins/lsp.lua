@@ -170,6 +170,11 @@ return {
                             },
                         },
                     },
+                    d2_lsp = {
+                        enable = true,
+                        cmd = { "d2", "lsp" },
+                        filetypes = { "d2" },
+                    },
                     -- rumoca = {
                     --     enable = true,
                     --     cmd = { "rumoca-lsp" },
