@@ -162,6 +162,19 @@ return {
                     clangd = { enable = true },
                     basedpyright = { enable = true },
                     astro = { enable = true },
+                    bacon_ls = {
+                        enabled = true,
+                        settings = {
+                            bacon_ls = {
+                                backend = "bacon",
+                            },
+                        },
+                    },
+                    d2_lsp = {
+                        enable = true,
+                        cmd = { "d2", "lsp" },
+                        filetypes = { "d2" },
+                    },
                     -- rumoca = {
                     --     enable = true,
                     --     cmd = { "rumoca-lsp" },

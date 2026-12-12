@@ -127,6 +127,11 @@ const MANIFEST = {
         manager: "cargo:src",
         desc: "格式化nushell",
     },
+    bacon: {
+        packages: ["bacon", "bacon-ls"],
+        manager: "cargo",
+        desc: "常驻后台的 rust 检查",
+    }
 
     # desktop
     qt-theme: {
@@ -349,7 +354,7 @@ const MANIFEST = {
         packages: ["asciinema-agg-bin"],
         desc: "转换asciinema到gif",
     },
-    screenkey: "按键回显",
+    showmethekey: "按键回显",
     obs-studio: "流录制",
 
     # cargo

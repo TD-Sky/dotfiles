@@ -25,7 +25,12 @@ return {
         ft = { "rust" },
         keys = {
             { "<leader>cc", "<cmd>RustLsp flyCheck<CR>", ft = "rust", desc = "主动检查" },
-            { "<leader>ce", "<cmd>RustLsp expandMacro<CR>", ft = "rust", desc = "展开宏" },
+            {
+                "<leader>ce",
+                "<cmd>RustLsp expandMacro<CR>",
+                ft = "rust",
+                desc = "展开宏",
+            },
             { "<leader>cg", "<cmd>RustLsp openCargo<CR>", ft = "rust", desc = "编辑Cargo.toml" },
             { "<leader>cd", "<cmd>RustLsp openDocs<CR>", ft = "rust", desc = "打开文档" },
             {
@@ -62,6 +67,7 @@ return {
                 settings = {
                     ["rust-analyzer"] = {
                         diagnostics = {
+                            enable = false,
                             disabled = { "proc-macro-disabled" },
                         },
                         check = {

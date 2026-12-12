@@ -11,7 +11,6 @@
     "npm:pi-context-view",
     "npm:@plannotator/pi-extension",
     "npm:@cortexkit/pi-magic-context",
-    "npm:@dietrichgebert/ponytail",
     {
       "source": "npm:@howaboua/pi-codex-conversion",
       "piExtmgrDisabled": {
