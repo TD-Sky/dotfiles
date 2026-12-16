@@ -9,8 +9,8 @@
     "npm:pi-extmgr",
     "npm:pi-fabric",
     "npm:pi-context-view",
-    "npm:@cortexkit/pi-magic-context",
     "npm:@plannotator/pi-extension",
+    "npm:pi-condense",
     {
       "source": "npm:@howaboua/pi-codex-conversion",
       "piExtmgrDisabled": {
@@ -31,17 +31,23 @@
   "defaultProvider": "opencode-go",
   "defaultModel": "deepseek-v4.1-flash",
   "defaultThinkingLevel": "high",
+  "lastChangelogVersion": "1.10.0",
+  "thinkingDisplay": "collapsed",
+  "contextPrune": {
+    "enabled": true,
+    "summarizerModel": "opencode-go/deepseek-v4.1-flash",
+    "summarizerThinking": "high",
+    "protectedPaths": ["**/skills/**/*.md"],
+    "autoBudgetThreshold": 0.6
+  },
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
     "{\"source\":\"npm:pi-tool-display\",\"scope\":\"user\"}": "0.5.0",
-    "{\"source\":\"npm:pi-anycopy\",\"scope\":\"user\"}": "0.3.6",
-    "{\"source\":\"npm:@howaboua/pi-codex-conversion\",\"scope\":\"user\"}": "5.1.3",
-    "{\"source\":\"npm:pi-condense\",\"scope\":\"user\"}": "2.13.1",
+    "{\"source\":\"npm:pi-anycopy\",\"scope\":\"user\"}": "0.3.9",
+    "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.67.2",
     "{\"source\":\"npm:pi-extmgr\",\"scope\":\"user\"}": "0.5.0",
-    "{\"source\":\"npm:@howaboua/pi-notes-compaction\",\"scope\":\"user\"}": "0.0.13",
-    "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.67.0",
-    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.9.1"
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.10.0",
+    "{\"source\":\"npm:pi-condense\",\"scope\":\"user\"}": "2.19.0"
   },
-  "hideThinkingBlock": true,
-  "lastChangelogVersion": "1.9.0"
+  "hideThinkingBlock": true
 }
