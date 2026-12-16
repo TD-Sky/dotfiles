@@ -10,6 +10,7 @@
     "npm:pi-fabric",
     "npm:pi-context-view",
     "npm:@plannotator/pi-extension",
+    "npm:pi-memory",
     "npm:pi-condense",
     {
       "source": "npm:@howaboua/pi-codex-conversion",
@@ -47,7 +48,8 @@
     "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.67.2",
     "{\"source\":\"npm:pi-extmgr\",\"scope\":\"user\"}": "0.5.0",
     "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.10.0",
-    "{\"source\":\"npm:pi-condense\",\"scope\":\"user\"}": "2.19.0"
+    "{\"source\":\"npm:pi-condense\",\"scope\":\"user\"}": "2.19.0",
+    "{\"source\":\"npm:pi-memory\",\"scope\":\"user\"}": "0.4.2"
   },
   "hideThinkingBlock": true
 }

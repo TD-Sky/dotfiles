@@ -21,7 +21,14 @@
       "wait",
       "web_enable",
       "web_search",
-      "write"
+      "write",
+      "memory_write",
+      "memory_forget",
+      "memory_restore",
+      "memory_read",
+      "scratchpad",
+      "memory_search",
+      "memory_status"
     ]
   },
   "configVersion": 4
