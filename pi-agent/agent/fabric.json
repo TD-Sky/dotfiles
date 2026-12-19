@@ -2,17 +2,14 @@
   "agents": {
     "defaultTools": [
       "bash",
-      "ctx_expand",
-      "ctx_memory",
-      "ctx_note",
-      "ctx_reduce",
-      "ctx_search",
+      "context_tree_query",
       "edit",
       "fabric_exec",
       "fetch_content",
       "find",
       "get_search_content",
       "grep",
+      "long_turn",
       "ls",
       "plannotator",
       "plannotator_inbox",
@@ -24,7 +21,14 @@
       "wait",
       "web_enable",
       "web_search",
-      "write"
+      "write",
+      "memory_write",
+      "memory_forget",
+      "memory_restore",
+      "memory_read",
+      "scratchpad",
+      "memory_search",
+      "memory_status"
     ]
   },
   "configVersion": 4
