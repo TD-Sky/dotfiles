@@ -45,5 +45,12 @@
     "{\"source\":\"npm:pi-condense\",\"scope\":\"user\"}": "2.19.1"
   },
   "thinkingDisplay": "hidden",
-  "hideThinkingBlock": true
+  "hideThinkingBlock": true,
+  "contextPrune": {
+    "enabled": true,
+    "summarizerModel": "opencode-go/deepseek-v4.1-flash",
+    "summarizerThinking": "high",
+    "protectedPaths": ["**/skills/**/*.md"],
+    "autoBudgetThreshold": 0.6
+  }
 }
