@@ -1,12 +1,12 @@
 [[plugin.deps]]
 use = "yazi-rs/plugins:git"
-rev = "1ef5fe0"
+rev = "67cefda"
 hash = "347cc6b190eb0c2fd60513cc7ae37412"
 
 [[plugin.deps]]
 use = "Rolv-Apneseth/starship"
-rev = "ea92cf4"
-hash = "9776f378459072b6c2875eae5addc49d"
+rev = "db3526e"
+hash = "31bd1e023226858a6dbb683b54eff1ba"
 
 [[plugin.deps]]
 use = "TD-Sky/sudo"
@@ -15,17 +15,17 @@ hash = "74129f78c811cfe7c694d86c3f634c26"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:toggle-pane"
-rev = "1ef5fe0"
+rev = "67cefda"
 hash = "5b2fbef7d1513ce38ff72623a071a5e"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:piper"
-rev = "1ef5fe0"
+rev = "67cefda"
 hash = "d1e0499cae5f3aeb628c267616d4b682"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:types"
-rev = "1ef5fe0"
+rev = "67cefda"
 hash = "d368d5a6a72657e1c0e7ee7340dcea8c"
 
 [[plugin.deps]]
@@ -35,13 +35,13 @@ hash = "8b0e87c3176e0d44f79a8656f79f0fa"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:chmod"
-rev = "1ef5fe0"
+rev = "67cefda"
 hash = "87472b05a8c420100f6a2b9cde1e7746"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:mount"
-rev = "1ef5fe0"
-hash = "f0dcc0ea71d5c59ce0d527f4b8a3937b"
+rev = "67cefda"
+hash = "87c6735e90fec4b6d8aca02451dde8a6"
 
 [flavor]
 deps = []
