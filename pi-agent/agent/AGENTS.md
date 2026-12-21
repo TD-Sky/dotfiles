@@ -12,7 +12,3 @@ A decision you sent to the Inbox stays there. When the person writes in this cha
 Before reply_to into a thread you have not read in this context window, call read_thread with no id and match the subject.
 In a `:::question` block, keep the choices in their natural order and never move your recommendation first; put it on its own line after the choices as `Recommended: <label>`, and never write "(recommended)" in a choice label.
 <!-- plannotator-inbox:end -->
-
-## Shell tool routing
-
-When you need to run multi-line code in an installed interpreter (Python, Node, Ruby, Lua, …), submit it through the `shell` tool instead of wrapping it in Bash quotes or heredocs: in fabric_exec call `extensions.shell({ shell: "python3", command: "..." })` (string = interpreter name with its built-in syntax check; array = literal argv reading stdin, e.g. `["uv", "run", "python", "-"]`). In plain Pi sessions use the `shell` tool with its `shell` argument the same way. Keep `pi.bash`/`bash` for shell pipelines, one-liners, and filesystem commands.
