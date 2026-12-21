@@ -3,7 +3,19 @@
     "npm:pi-web-access",
     "npm:@ff-labs/pi-fff",
     "npm:@spences10/pi-skills",
-    "npm:pi-tool-display",
+    {
+      "source": "npm:pi-tool-display",
+      "piExtmgrDisabled": {
+        "version": 1,
+        "originalForm": "string",
+        "fields": {}
+      },
+      "extensions": [],
+      "skills": [],
+      "prompts": [],
+      "themes": [],
+      "autoload": true
+    },
     "npm:pi-anycopy",
     "npm:@narumitw/pi-btw",
     "npm:pi-extmgr",
@@ -27,12 +39,13 @@
     },
     {
       "source": "~/.config/nono/packages/nolabs-ai/pi"
-    }
+    },
+    "git:github.com/xz-dev/pi-the-right-shell"
   ],
   "defaultProvider": "opencode-go",
   "defaultModel": "glm-5.3",
   "defaultThinkingLevel": "high",
-  "lastChangelogVersion": "1.10.0",
+  "lastChangelogVersion": "1.12.0",
   "thinkingDisplay": "collapsed",
   "contextPrune": {
     "enabled": true,
@@ -46,7 +59,7 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
     "{\"source\":\"npm:pi-tool-display\",\"scope\":\"user\"}": "0.5.0",
-    "{\"source\":\"npm:pi-anycopy\",\"scope\":\"user\"}": "0.3.9",
+    "{\"source\":\"npm:pi-anycopy\",\"scope\":\"user\"}": "0.3.10",
     "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.68.1",
     "{\"source\":\"npm:pi-extmgr\",\"scope\":\"user\"}": "0.5.0",
     "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.10.0",
