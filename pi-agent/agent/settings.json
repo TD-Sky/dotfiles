@@ -30,14 +30,14 @@
     }
   ],
   "defaultProvider": "opencode-go",
-  "defaultModel": "deepseek-v4.1-flash",
+  "defaultModel": "glm-5.3",
   "defaultThinkingLevel": "high",
   "lastChangelogVersion": "1.10.0",
   "thinkingDisplay": "collapsed",
   "contextPrune": {
     "enabled": true,
     "summarizerModel": "opencode-go/deepseek-v4.1-flash",
-    "summarizerThinking": "high",
+    "summarizerThinking": "low",
     "protectedPaths": [
       "**/skills/**/*.md"
     ],

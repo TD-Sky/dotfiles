@@ -31,5 +31,13 @@
       "memory_status"
     ]
   },
+  "models": {
+    "aliases": {
+      "worker": {
+        "model": "opencode-go/deepseek-v4.1-flash",
+        "thinking": "low"
+      }
+    }
+  },
   "configVersion": 4
 }
