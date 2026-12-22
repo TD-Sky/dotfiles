@@ -67,7 +67,7 @@ return {
                 settings = {
                     ["rust-analyzer"] = {
                         diagnostics = {
-                            enable = false,
+                            enable = true,
                             disabled = { "proc-macro-disabled" },
                         },
                         check = {

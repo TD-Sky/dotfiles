@@ -163,7 +163,7 @@ return {
                     basedpyright = { enable = true },
                     astro = { enable = true },
                     bacon_ls = {
-                        enabled = true,
+                        enabled = false,
                         settings = {
                             bacon_ls = {
                                 backend = "bacon",
