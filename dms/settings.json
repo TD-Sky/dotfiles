@@ -315,6 +315,7 @@
       "spacing": 4,
       "itemSpacing": 4,
       "margin": 0,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 1,
       "followInterfaceStyle": true,
@@ -556,5 +557,6 @@
   ],
   "lockScreenShowPowerActions": true,
   "osdInputMethodEnabled": false,
-  "motionDuration": 0
+  "motionDuration": 0,
+  "calendarBackend": "auto"
 }
