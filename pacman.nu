@@ -374,7 +374,7 @@ const MANIFEST = {
     cargo-depgraph: "依赖图",
     cargo-update: "更新cargo安装的应用",
     cargo-cache: "管理缓存",
-    cargo-zigbuild: "无痛链接指定版本glibc",
+    cargo-portable: "无痛交叉编译",
     cargo-wizard: "编译配置",
     cargo-binstall: "下载crate的二进制",
     cargo-get: {
