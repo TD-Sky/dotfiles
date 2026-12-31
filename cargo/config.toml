@@ -26,6 +26,14 @@ codegen-units = 1
 linker = "clang"
 rustflags = ["-C", "link-arg=--ld-path=wild"]
 
+[target.x86_64-unknown-linux-musl]
+linker = "clang"
+rustflags = ["-C", "link-arg=--ld-path=wild"]
+
+[target.aarch64-unknown-linux-gnu]
+linker = "clang"
+rustflags = ["-C", "link-arg=--ld-path=wild"]
+
 [source]
 crates-io = { replace-with = "rsproxy-sparse" }
 rsproxy-sparse = { registry = "sparse+https://rsproxy.cn/index/" }

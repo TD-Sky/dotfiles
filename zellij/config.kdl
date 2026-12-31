@@ -657,3 +657,6 @@ terminal {
     blur true
     font "JetBrainsMono Nerd Font Mono"
 }
+
+// 禁止自动进入滚动模式
+scroll_mode_sync false
